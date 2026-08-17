@@ -1,280 +1,160 @@
 <div align="center">
 
-# 👋 Hi, I'm Waleed Arman
+<br>
 
-### Software Engineering Student | Full-Stack Developer | QA Engineer
+# Waleed Arman
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Full-Stack+Web+Developer;Software+Engineering+Student;Frontend+%26+Backend+Developer;QA+%26+Automation+Enthusiast;Building+Reliable+Digital+Experiences" alt="Typing SVG" />
+### `software engineer · full-stack · quality engineering`
 
-<br/>
+<br>
 
-<a href="https://www.linkedin.com/in/waleed-arman/">
-  <img src="https://img.shields.io/badge/LinkedIn-Waleed%20Arman-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<a href="https://waleed-arman-portfolio.vercel.app/">portfolio</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/waleed-arman/">linkedin</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="mailto:armanwaleed89@gmail.com">email</a>
 
-<a href="mailto:armanwaleed89@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<br><br>
 
-<a href="https://waleed-arman-portfolio.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=waleedarman&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+<pre>
+┌──────────────────────────────────────────────────────────────┐
+│                                                              │
+│   waleed@dev:~$ whoami                                       │
+│                                                              │
+│   Software Engineer building products across                 │
+│   frontend, backend and quality engineering.                 │
+│                                                              │
+│   I care about clean interfaces, solid architecture,         │
+│   reliable APIs and software that actually works.            │
+│                                                              │
+└──────────────────────────────────────────────────────────────┘
+</pre>
 
 </div>
 
----
+<br>
 
-## 👨‍💻 About Me
+## 01 / About
 
-I'm a Software Engineering student passionate about building reliable, scalable, and user-focused software.
+I build software from interface to API.
 
-I enjoy working across the full software development lifecycle, from designing user interfaces and developing APIs to testing applications and improving software quality.
+My work sits between **product engineering**, **full-stack development**, and **software quality**.
 
-My main areas of interest include:
+Currently studying Software Engineering at **An-Najah National University**, while working on real projects involving web applications, mobile apps, APIs, automation testing and AI-powered systems.
 
-💻 Full-Stack Web Development  
-🎨 Frontend Development & UI/UX  
-⚙️ Backend Development & REST APIs  
-🧪 Software Testing & QA Automation  
-🚀 Modern Web Technologies  
-📱 Mobile Application Development  
+<br>
 
-I enjoy learning new technologies, solving real-world problems, and turning ideas into working products.
-
----
-
-## 🚀 What I'm Currently Focused On
-
-🔹 Building modern Full-Stack applications  
-🔹 Developing RESTful APIs and backend services  
-🔹 Improving automated testing and QA workflows  
-🔹 Writing clean, maintainable, and reusable code  
-🔹 Exploring AI-powered software solutions  
-🔹 Improving software architecture and development practices  
-
----
-
-# 🛠️ Tech Stack
-
-## 💻 Programming Languages
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=js,ts,python,php,java,cpp,cs" />
-</p>
-
-## 🎨 Frontend Development
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,angular,html,css,scss,tailwind,bootstrap,vite" />
-</p>
-
-## ⚙️ Backend Development
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,laravel,php,python" />
-</p>
-
-## 🗄️ Databases & Cloud
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb,supabase,aws,firebase,vercel" />
-</p>
-
-## 🧪 Testing & QA
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=selenium,postman" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Appium-662D91?style=for-the-badge&logo=appium&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Manual%20Testing-007ACC?style=for-the-badge"/>
-</p>
-
-## 🔧 Tools & Workflow
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,docker" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white"/>
-</p>
-
----
-
-# 💼 Experience
+## 02 / Selected Work
 
 <table>
 <tr>
-<td width="50%">
-
-### 💻 Full Stack Intern
-### GRIDS APP
-
-Worked on responsive web applications using modern frontend and full-stack technologies.
-
-`HTML` `CSS` `SCSS` `Bootstrap` `JavaScript` `React` `Next.js` `Node.js`
-
-</td>
-
-<td width="50%">
-
-### 🧪 QA Intern
-### ASAL Technologies
-
-Performed manual and automated software testing and helped validate web application functionality.
-
-`Selenium` `Test Cases` `Bug Reporting` `Manual Testing` `QA`
-
-</td>
-</tr>
-</table>
-
----
-
-# 🌟 Featured Projects
-
-<table>
-
-<tr>
-
 <td width="50%" valign="top">
 
 ### ☕ BonWbondoq
 
-Full-stack mobile roastery management system designed to handle multiple branches and operational workflows.
+A full-stack management system for a multi-branch coffee roastery.
 
-#### Tech Stack
-`Laravel` `MySQL` `React Native` `Expo` `Axios` `NativeWind`
+Built inventory flows, branch separation, employee management, roasting operations and shipment distribution.
 
-#### Features
-📦 Smart inventory management  
-🏢 Multi-branch management  
-👥 Employee & manager workflows  
-🔥 Roasting operations  
-🚚 Shipment distribution  
-🔐 Role-based functionality  
+`React Native` `Laravel` `MySQL` `Expo`
+
+<br>
+
+<a href="#">mobile ↗</a>&nbsp;&nbsp;
+<a href="#">backend ↗</a>
 
 </td>
 
 <td width="50%" valign="top">
 
-### 🌐 Personal Portfolio
+### ✈ TravelAI
 
-Responsive developer portfolio focused on modern UI, animations, and interactive experiences.
+AI-powered travel platform that creates personalized destinations and trip itineraries.
 
-#### Tech Stack
-`React` `Vite` `Tailwind CSS` `Three.js` `GSAP`
+Worked across frontend architecture, FastAPI services, database design and AI integrations.
 
-#### Features
-🎨 Modern dark UI  
-🌌 Interactive 3D background  
-✨ Smooth animations  
-📱 Responsive design  
-💼 Projects & experience showcase  
+`React` `TypeScript` `FastAPI` `PostgreSQL` `AI`
 
-<br/>
+<br>
 
-<a href="https://waleed-arman-portfolio.vercel.app/">
-  <img src="https://img.shields.io/badge/Live%20Demo-Visit%20Website-000000?style=for-the-badge&logo=vercel"/>
-</a>
+<a href="#">source ↗</a>
 
 </td>
-
 </tr>
 
 <tr>
-
 <td width="50%" valign="top">
 
-### 🧪 Playwright E2E Framework
+### 🧪 Playwright Framework
 
-Modular End-to-End testing framework developed for SauceDemo.
+Modular end-to-end automation framework for SauceDemo.
 
-#### Tech Stack
-`Playwright` `TypeScript`
+Covers authentication, products, cart, sorting and checkout with reusable test architecture.
 
-#### Automated Flows
-🔐 Login  
-🛒 Cart  
-💳 Checkout  
-🔄 Product Sorting  
-🌐 Cross-browser testing  
+`Playwright` `TypeScript` `E2E`
+
+<br>
+
+<a href="#">repository ↗</a>
 
 </td>
 
 <td width="50%" valign="top">
 
-### ✈️ AI Travel Companion
+### ◼ Personal Portfolio
 
-AI-powered travel application designed to create personalized travel experiences and intelligent trip plans.
+Interactive developer portfolio focused on motion and visual experience.
 
-#### Technologies
+Built with animated scenes, responsive layouts and modern frontend tooling.
 
-`React` `TypeScript` `FastAPI` `Python` `REST API` `AI`
+`React` `Three.js` `GSAP` `Tailwind`
 
-#### Focus
+<br>
 
-🤖 AI-powered recommendations  
-🗺️ Trip planning  
-📅 Intelligent itineraries  
-⚡ Full-stack architecture  
+<a href="https://waleed-arman-portfolio.vercel.app/">live ↗</a>
 
 </td>
-
 </tr>
-
 </table>
 
----
+<br>
 
-# 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=waleedarman&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=waleedarman&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-
-</div>
-
-<br/>
+## 03 / Stack
 
 <div align="center">
 
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=waleedarman&theme=tokyonight&hide_border=true" />
+### build
+
+<img src="https://skillicons.dev/icons?i=react,ts,js,angular,tailwind,html,css&theme=dark">
+
+### engineer
+
+<img src="https://skillicons.dev/icons?i=python,php,laravel,nodejs,mysql,mongodb,supabase&theme=dark">
+
+### test
+
+<img src="https://skillicons.dev/icons?i=selenium,postman&theme=dark">
+
+`Playwright` · `Cypress` · `Appium` · `Manual QA`
+
+### ship
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,vercel,aws,vite,figma&theme=dark">
 
 </div>
 
----
+<br>
 
-# 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=waleedarman&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
-
-</div>
-
----
-
-# 🎯 Development Philosophy
+## 04 / Experience
 
 ```text
-Clean Code
-    ↓
-Maintainable Architecture
-    ↓
-Reliable Testing
-    ↓
-Great User Experience
-    ↓
-Better Software
+2025
+│
+├── Full-Stack Intern
+│   GRIDS APP
+│
+├── QA Intern
+│   ASAL Technologies
+│
+└── Data Entry Intern
+    eMicrolearn
