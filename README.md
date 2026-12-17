@@ -2,6 +2,8 @@
 
 **Software Engineering Student** · Full-Stack Development · QA Automation
 
+<p align="center"><img src="./assets/clawd-walk.svg" width="100%" alt="Animated Clawd mascot walking across a dotted line" /></p>
+
 [Portfolio](https://waleed-arman-portfolio.vercel.app/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/waleed-arman/) &nbsp;·&nbsp; [Email](mailto:armanwaleed89@gmail.com)
 
 ```typescript
@@ -111,5 +113,6 @@ I prefer reusable locators, meaningful assertions, isolated test cases, and veri
 
 ## `~/activity`
 
-[Contribution activity](https://github.com/waleedarman#js-contribution-activity) · [All repositories](https://github.com/waleedarman?tab=repositories)
+<p align="center"><img src="./assets/orbital-contributions.svg" width="100%" alt="Animated orbital contribution calendar for Waleed Arman" /></p>
 
+[Contribution activity](https://github.com/waleedarman#js-contribution-activity) · [All repositories](https://github.com/waleedarman?tab=repositories)
