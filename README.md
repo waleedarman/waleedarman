@@ -2,6 +2,12 @@
 
 **Software Engineering Student** · Full-Stack Development · QA Automation
 
+<p align="center">
+  <a href="https://github.com/sarthakvs/sarthakvs/blob/main/coding.gif">
+    <img src="https://raw.githubusercontent.com/sarthakvs/sarthakvs/main/coding.gif" width="650" alt="Animated developer working at a multi-monitor programming workstation" />
+  </a>
+</p>
+
 <p align="center"><img src="./assets/clawd-walk.svg" width="100%" alt="Animated Clawd mascot walking across a dotted line" /></p>
 
 [Portfolio](https://waleed-arman-portfolio.vercel.app/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/waleed-arman/) &nbsp;·&nbsp; [Email](mailto:armanwaleed89@gmail.com)
