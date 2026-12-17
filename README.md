@@ -1,12 +1,12 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A4049,100:0D7377&height=240&section=header&text=Waleed%20Arman&desc=Software%20Engineering%20Student%20%7C%20Full-Stack%20Developer%20%7C%20QA%20Engineer&fontSize=64&fontAlignY=35&descAlignY=60&animation=fadeIn&fontColor=ffffff&descColor=E8F5F5" alt="Waleed Arman — Software Engineering Student, Full-Stack Developer and QA Engineer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A4049,100:0D7377&height=240&section=header&text=Waleed%20Arman&desc=Software%20Engineer&fontSize=64&fontAlignY=35&descAlignY=60&animation=fadeIn&fontColor=ffffff&descColor=E8F5F5" alt="Waleed Arman — Software Engineer" />
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1200&color=23A7A4&center=true&vCenter=true&width=820&lines=Software+Engineering+%40+An-Najah+National+University;Full-Stack+Development+%7C+REST+APIs;Web+%26+Mobile+Test+Automation;Build.+Test.+Improve." alt="Animated introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1200&color=23A7A4&center=true&vCenter=true&width=820&lines=An-Najah+National+University+Graduate;Build.+Test.+Improve." alt="Animated introduction" />
 
   <p>
-    <img src="https://img.shields.io/badge/Backend-Laravel-0D7377?style=for-the-badge" alt="Backend: Laravel" />
-    <img src="https://img.shields.io/badge/Testing-Playwright%20%2B%20Appium-1B2A4A?style=for-the-badge" alt="Testing: Playwright and Appium" />
-    <img src="https://img.shields.io/badge/Data-Spark%20%2B%20Kafka-0D7377?style=for-the-badge" alt="Data: Spark and Kafka" />
+    <img src="https://img.shields.io/badge/Graduated-2026-0D7377?style=for-the-badge" alt="Graduated in 2026" />
+    <img src="https://img.shields.io/badge/Based%20In-Palestine-1B2A4A?style=for-the-badge" alt="Based in Palestine" />
+    <img src="https://img.shields.io/badge/Jerusalem%20Hackathon-3rd%20Place-0D7377?style=for-the-badge" alt="Jerusalem Hackathon: third place" />
   </p>
 </div>
 
@@ -22,15 +22,33 @@
 
 ## About Me
 
-I build applications around real workflows, develop APIs, and write automated tests to verify that the system works as intended.
+I'm a **Software Engineer** and graduate of **An-Najah National University**, specializing in Software Engineering. My interests span full-stack web development, mobile applications, quality engineering, and artificial intelligence.
+
+I build end-to-end applications with React, React Native, Laravel, and REST APIs, and develop automated tests for web, mobile, and API workflows. I'm also exploring AI systems, with knowledge of **Retrieval-Augmented Generation (RAG)** and AI-assisted development.
+
+### Experience
+
+- **GRIDS APP** — Full-Stack Development Internship
+- **ASAL Technologies** — QA Engineering Internship
+- **ASAL Technologies** — Advanced QA Automation Training
+
+### Achievements & certifications
+
+- **3rd Place — Jerusalem Hackathon** · September 2026
+- Participated in the Innovation Hackathon and RAG Hackathon.
+- **Full Stack Developer** — Udacity · 2026
+- **Front End Web Developer** — Udacity · 2025
+- **AI Fundamentals** · 2026
 
 ## `~/stack`
 
 ```yaml
 frontend: [React, Angular, TypeScript, JavaScript, Tailwind CSS]
+mobile:   [React Native, Expo, NativeWind]
 backend:  [Laravel, PHP, Node.js, REST APIs]
 testing:  [Java, Playwright, Appium, Cypress, TestNG, Postman]
 data:     [Scala, Apache Spark, Apache Kafka]
+ai:       [RAG fundamentals, AI-assisted development]
 database: [MySQL, MongoDB, SQL]
 tools:    [Git, Docker]
 ```
