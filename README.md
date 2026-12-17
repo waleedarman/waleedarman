@@ -1,6 +1,14 @@
-# Waleed Arman
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A4049,100:0D7377&height=240&section=header&text=Waleed%20Arman&desc=Software%20Engineering%20Student%20%7C%20Full-Stack%20Developer%20%7C%20QA%20Engineer&fontSize=64&fontAlignY=35&descAlignY=60&animation=fadeIn&fontColor=ffffff&descColor=E8F5F5" alt="Waleed Arman — Software Engineering Student, Full-Stack Developer and QA Engineer" />
 
-**Software Engineering Student** · Full-Stack Development · QA Automation
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1200&color=23A7A4&center=true&vCenter=true&width=820&lines=Software+Engineering+%40+An-Najah+National+University;Full-Stack+Development+%7C+REST+APIs;Web+%26+Mobile+Test+Automation;Build.+Test.+Improve." alt="Animated introduction" />
+
+  <p>
+    <img src="https://img.shields.io/badge/Backend-Laravel-0D7377?style=for-the-badge" alt="Backend: Laravel" />
+    <img src="https://img.shields.io/badge/Testing-Playwright%20%2B%20Appium-1B2A4A?style=for-the-badge" alt="Testing: Playwright and Appium" />
+    <img src="https://img.shields.io/badge/Data-Spark%20%2B%20Kafka-0D7377?style=for-the-badge" alt="Data: Spark and Kafka" />
+  </p>
+</div>
 
 <p align="center">
   <a href="https://github.com/sarthakvs/sarthakvs/blob/main/coding.gif">
@@ -12,15 +20,7 @@
 
 [Portfolio](https://waleed-arman-portfolio.vercel.app/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/waleed-arman/) &nbsp;·&nbsp; [Email](mailto:armanwaleed89@gmail.com)
 
-```typescript
-const developer = {
-  name: "Waleed Arman",
-  university: "An-Najah National University",
-  location: "Palestine",
-  focus: ["Full-stack development", "Quality engineering", "Data pipelines"],
-  approach: "Build. Test. Improve."
-} as const;
-```
+## About Me
 
 I build applications around real workflows, develop APIs, and write automated tests to verify that the system works as intended.
 
